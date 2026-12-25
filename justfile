@@ -6,6 +6,7 @@ import 'just/install.just'
 # `install` recipe for it (plain, or tagged [unix]/[linux]/[macos]/[windows]).
 mod annotree 'tools/annotree'
 mod cc-transcript 'tools/cc-transcript'
+mod claude-inventory 'tools/claude-inventory'
 
 [private]
 default:

@@ -74,3 +74,4 @@ Notes for writing recipes:
 |------|--------------|
 | [annotree](tools/annotree/) | Turn a file/directory listing into a Markdown tree to annotate with notes and paste into Claude |
 | [cc-transcript](tools/cc-transcript/) | Convert Claude Code session transcripts (JSONL) to readable Markdown, including after compaction |
+| [claude-inventory](tools/claude-inventory/) | List every Claude Code instruction and config file, hashed so duplicates sort together |

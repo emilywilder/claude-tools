@@ -1,0 +1,16 @@
+import '../../just/install.just'
+
+src := source_directory() / "claude-inventory.zsh"
+dest := bindir / "claude-inventory"
+
+# Install claude-inventory into bindir
+[unix]
+install:
+    @mkdir -p {{quote(bindir)}}
+    @rm -f {{quote(dest)}}
+    @if [ {{quote(mode)}} = link ]; then \
+        ln -s {{quote(src)}} {{quote(dest)}}; \
+    else \
+        cp {{quote(src)}} {{quote(dest)}} && chmod 755 {{quote(dest)}}; \
+    fi
+    @echo "    {{dest}}"
